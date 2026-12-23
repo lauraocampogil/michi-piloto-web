@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plan de vuelo 001 · La alarma imposible · Michi Piloto</title>
+<meta name="description" content="Los prompts y los pasos para hacer tu propia alarma que no se apaga hasta que te levantas, con IA.">
+<link rel="icon" href="../icono.png">
+<style>
+@font-face{font-family:Fr;src:url(../fraunces-latin-900-italic.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:In;src:url(../inter-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Mo;src:url(../jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+:root{--papel:#F2EBDD;--papel2:#FBF7EE;--tinta:#1B2A4A;--rojo:#E2492F;--suave:#7D776A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background-image:radial-gradient(rgba(27,42,74,.08) 2px,transparent 2px);background-size:26px 26px}
+main{max-width:720px;margin:0 auto;padding:34px 20px 70px}
+.volver{font:700 12px Mo;letter-spacing:.12em;color:var(--suave);text-decoration:none}
+.billete{background:var(--papel2);border-radius:22px;overflow:hidden;margin:18px 0 28px;box-shadow:0 12px 30px rgba(27,42,74,.1)}
+.billete .top{background:var(--tinta);color:var(--papel);padding:12px 20px;display:flex;justify-content:space-between;font:700 12px Mo;letter-spacing:.14em}
+.billete .top b{color:var(--rojo)}
+.billete .in{padding:22px 20px 24px}
+h1{font:900 italic 44px/1.02 Fr}
+h1 span{color:var(--rojo)}
+.sub{color:var(--suave);margin-top:10px}
+.datos{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.datos span{font:700 12px Mo;letter-spacing:.06em;background:var(--tinta);color:var(--papel);padding:6px 10px;border-radius:8px}
+h2{font:900 italic 30px/1.1 Fr;margin:38px 0 6px}
+h2 small{display:block;font:700 12px Mo;letter-spacing:.14em;color:var(--rojo);margin-bottom:6px;font-style:normal}
+p{margin:8px 0}
+.prompt{position:relative;background:#1B2A4A;color:#F2EBDD;border-radius:16px;padding:48px 18px 18px;margin:14px 0;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap}
+.copiar{position:absolute;top:10px;right:10px;border:0;border-radius:8px;background:var(--rojo);color:#fff;font:700 11px Mo;letter-spacing:.08em;padding:7px 10px;cursor:pointer}
+.turb{border-left:4px solid var(--rojo);background:var(--papel2);padding:12px 16px;border-radius:0 12px 12px 0;margin:14px 0}
+.turb b{font:700 12px Mo;letter-spacing:.12em;color:var(--rojo);display:block;margin-bottom:4px}
+ul{margin:8px 0 8px 20px}
+.tarjeta{display:flex;justify-content:space-between;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--papel2);border-radius:18px;padding:18px;margin-top:12px;box-shadow:0 8px 22px rgba(27,42,74,.08)}
+.tarjeta b{font:900 italic 22px Fr;display:block}
+.tarjeta small{color:var(--suave)}
+.flecha{flex:none;width:42px;height:42px;border-radius:50%;background:var(--rojo);color:#fff;display:grid;place-items:center}
+.nota{font-size:12px;color:var(--suave);margin-top:26px}
+</style></head>
+<body><main>
+<a class="volver" href="../">← MICHI PILOTO</a>
+
+<div class="billete">
+  <div class="top"><span>PLAN DE VUELO 001</span><b>✈</b></div>
+  <div class="in">
+    <h1>La alarma que <span>no te deja dormir</span></h1>
+    <p class="sub">Los pasos y los prompts exactos para hacer tu propia versión de una app como Alarmy, con IA y sin empezar de cero.</p>
+    <div class="datos"><span>5 ETAPAS</span><span>EXPO + IA</span><span>1 TARDE</span></div>
+  </div>
+</div>
+
+<p>La idea es simple: la alarma no se apaga hasta que haces algo que te obliga a levantarte. Alarmy lo hace con fotos, sentadillas y pasos. Aquí no vamos a copiar su app: vamos a entender por qué funciona y a hacer <b>una versión con tu propio giro</b>. Copia cada prompt en tu IA (Claude, ChatGPT o la que uses) en orden.</p>
+
+<h2><small>ETAPA 1 · RADAR</small>Entender por qué funciona</h2>
+<p>Antes de escribir código, que la IA estudie la app original y sus críticas. De ahí salen tus mejoras.</p>
+<div class="prompt"><button class="copiar">COPIAR</button>Actúa como analista de producto de apps móviles. Analiza la app Alarmy (alarma que no se apaga hasta completar una misión).
+
+1. Explica en 5 puntos por qué la gente paga por ella: qué problema resuelve y qué emoción usa.
+2. Describe su modelo de negocio: qué es gratis, qué es de pago y en qué momento aparece el paywall.
+3. Resume las 5 quejas que más se repiten en sus reseñas de la App Store y Google Play.
+4. Propón 3 mejoras concretas que respondan a esas quejas, para una app nueva con identidad propia.
+
+Responde con títulos cortos y listas. No inventes cifras: si no sabes un dato, dilo.</div>
+
+<h2><small>ETAPA 2 · DISEÑO</small>Que no parezca hecha por IA</h2>
+<p>El error más común: degradados, emojis y tarjetas de cristal. Dale una dirección clara.</p>
+<div class="prompt"><button class="copiar">COPIAR</button>Quiero diseñar una app de alarma llamada [NOMBRE] para gente a la que le cuesta levantarse.
+
+Crea un brief de diseño con:
+- Una sola idea visual fuerte (ejemplo: negro y un color eléctrico, números enormes en tipografía condensada, como las apps deportivas).
+- Paleta de máximo 4 colores con sus códigos HEX.
+- 2 tipografías gratuitas de Google Fonts y para qué usar cada una.
+- Reglas: sin degradados, sin emojis, sin tarjetas de cristal, iconos de línea del mismo grosor, texto mínimo en cada pantalla.
+- Las 5 pantallas: inicio con alarmas, elegir misión, alarma sonando, misión cumplida y paywall.
+
+Para cada pantalla, describe qué se ve arriba, en el centro y abajo.</div>
+
+<h2><small>ETAPA 3 · MOTORES</small>Construir la app</h2>
+<p>Usa este prompt en una herramienta de programación con IA (Claude Code, Cursor o similar) dentro de un proyecto nuevo de Expo.</p>
+<div class="prompt"><button class="copiar">COPIAR</button>Crea una app con Expo (React Native + TypeScript) llamada [NOMBRE], siguiendo este brief de diseño: [PEGA EL BRIEF DE LA ETAPA 2].
+
+Funciones:
+1. Lista de alarmas: hora, días de la semana, activar/desactivar. Guárdalas en el dispositivo (AsyncStorage).
+2. Misión para apagarla: caminar N pasos (por defecto 30), con un selector de + y −.
+3. Cuando llega la hora: notificación con sonido largo (expo-notifications) y, al abrirla, pantalla de alarma a pantalla completa con el sonido en bucle (expo-av).
+4. Contador de pasos real con el acelerómetro (expo-sensors): cuenta un paso cuando la aceleración supera un umbral, con al menos 350 ms entre pasos para no contar sacudidas.
+5. Al completar la misión: para el sonido y muestra la pantalla de "misión cumplida" con la racha de la semana.
+
+Organiza el código en carpetas (screens, components, hooks, lib). Explica cómo probarla en mi móvil con Expo Go.</div>
+<div class="turb"><b>TURBULENCIA</b>En iPhone, una app no puede sonar sin parar con el móvil bloqueado como el reloj del sistema: depende de las notificaciones. Pide a la IA que use un sonido de notificación largo, que repita la notificación cada minuto hasta que abras la app, y prueba siempre con el móvil bloqueado.</div>
+
+<h2><small>ETAPA 4 · TRAMPAS</small>Que no se pueda hacer trampa</h2>
+<div class="prompt"><button class="copiar">COPIAR</button>En mi app de alarma con misión de pasos, la gente hace trampa agitando el móvil desde la cama.
+
+Mejora el detector de pasos para que:
+- Solo cuente pasos con un ritmo de caminar (entre 1 y 3 pasos por segundo).
+- Ignore movimientos muy bruscos o demasiado rápidos.
+- Pida que los pasos sean seguidos: si pasan más de 5 segundos sin pasos, el contador baja.
+
+Explica el cambio con comentarios en el código y dime cómo probarlo.</div>
+
+<h2><small>ETAPA 5 · ATERRIZAJE</small>Paywall y lanzamiento</h2>
+<div class="prompt"><button class="copiar">COPIAR</button>Mi app de alarma [NOMBRE] ya funciona. Ayúdame a lanzarla:
+
+1. Propón qué funciones dejar gratis y cuáles en la versión Pro, y un precio mensual y anual razonable para Europa.
+2. Escribe el texto del paywall en 2 frases cortas como máximo.
+3. Crea la ficha de la App Store: nombre (30 caracteres), subtítulo (30), palabras clave (100) y una descripción corta.
+4. Dame 5 ideas de vídeos cortos para TikTok que enseñen la app en acción.</div>
+
+<h2><small>CABINA</small>Herramientas del vuelo</h2>
+<p>Lo que uso para hacer los vídeos del Michi. Si quieres que tu alarma tenga una voz que grite "¡arriba!", también sirve para eso.</p>
+<a class="tarjeta" id="eleven" href="https://try.elevenlabs.io/aiuwlzlai3fm"><div><b>ElevenLabs</b><small>Voces con IA para tu app o tus vídeos</small></div><div class="flecha">→</div></a>
+
+<p class="nota">Este plan es una guía educativa para crear tu propia app con identidad propia. No uses el nombre, el logo, los textos ni el diseño de la app original. Algunos enlaces son de afiliado: si te suscribes, el Michi gana una comisión sin que pagues más.</p>
+</main>
+<script>
+document.querySelectorAll('.copiar').forEach(b=>b.onclick=()=>{const t=b.parentElement.innerText.replace(/^COPIAR\s*/,'');navigator.clipboard.writeText(t).then(()=>{b.textContent='COPIADO';setTimeout(()=>b.textContent='COPIAR',1500)})});
+const e=document.getElementById('eleven');if(e.getAttribute('href').startsWith('PON_AQUI'))e.style.display='none';
+</script>
+</body></html>

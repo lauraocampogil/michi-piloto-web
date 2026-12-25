@@ -1,0 +1,24 @@
+{
+  "name": "michi-robot",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node worker/cron.mjs", "una": "node -e \"import('./worker/run.mjs').then(m=>m.runOnce())\"" },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/montserrat": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/media-parser": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "playwright": "1.49.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.550",
+    "typescript": "^5.6.3",
+    "@types/react": "^18.3.12"
+  }
+}
